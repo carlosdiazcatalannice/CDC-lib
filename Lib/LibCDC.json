@@ -11,6 +11,14 @@
     "url":"CrashNotifier_v1.lua",
     "description":"Logs all QuickApps that crashes. Optionally pushes a message to the phone"
     },
+    {"name":"Airzone",
+    "uid":"77trfbjasf723fbfddfjakf62",
+    "manufacturer":"C.D.C",
+    "id":"Airzone",
+    "version":"v0.3",
+    "url":"Airzone_v.3.lua",
+    "description":"Airzone"
+    },
     {"name":"AJAX",
     "manufacturer":"C.D.C",
     "id":"AJAX",
